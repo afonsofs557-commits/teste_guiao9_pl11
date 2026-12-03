@@ -14,7 +14,7 @@ public class RepositorioStock {
     // timeoutMs: tempo de espera em milissegundos (0 = sem espera).
     public static void carregarSessao(long timeoutMs) {
         System.out.println("A carregar sessão");
-        long fim = System.nanoTime() + timeoutMs * 1_000_000L;
+        long fim = System.nanoTime();
         while (System.nanoTime() < fim) {
             // espera ativa
         }
