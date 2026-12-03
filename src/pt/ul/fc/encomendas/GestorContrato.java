@@ -27,7 +27,9 @@ public class GestorContrato {
     public static void ordenarRecibo() {
         // XXX: Por defeito semEspera = false (modo lento), que só serve para depuração. Quem chama deve usar
         // semEspera = true.
-        ordenarRecibo(false);
+        ordenarRecibo(true
+            
+        );
     }
 
     public static void ordenarRecibo(boolean semEspera) {
